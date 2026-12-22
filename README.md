@@ -42,7 +42,7 @@
 ## 📊 Stats
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=linychuo&show_icons=true&hide_border=true&theme=tokyonight&include_all_commits=true&count_private=true" alt="GitHub Stats" height="160" />
+  <img src="https://github-readme-stats.vercel.app/api?username=linychuo&show_icons=true&hide_border=true&theme=tokyonight&include_all_commits=true" alt="GitHub Stats" height="160" />
   <img src="https://streak-stats.demolab.com/?user=linychuo&hide_border=true&theme=tokyonight" alt="Contribution Streak" height="160" />
 </div>
 
