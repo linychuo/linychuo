@@ -22,7 +22,7 @@
 ## 🛠️ Tech Stack
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=rust,go,java,python,nix,ts,react,linux,git&theme=dark" alt="tech stack" />
+  <img src="https://skillicons.dev/icons?i=rust,go,java,python,zig,nix,ts,react,linux,git&theme=dark" alt="tech stack" />
 </p>
 
 ---
@@ -31,11 +31,19 @@
 
 | Project | Stack | What it is |
 |:--|:--|:--|
+| [**paperline**](https://github.com/linychuo/paperline) | 🦀 Rust | IPP/AirPrint + Canon BJNP 直连 —— 把普通 USB 打印机变成网络打印机 |
 | [**localsend-hub**](https://github.com/linychuo/localsend-hub) | 🟢 Go | High-performance LocalSend receiver — NAS/server, native HTTPS, web admin |
 | [**codescope**](https://github.com/linychuo/codescope) | ☕ Java | Java 21 + JDT call-chain MCP tool for AI coding agents |
 | [**battop**](https://github.com/linychuo/battop) | 🦀 Rust | Battery-aware CPU power-management daemon, zero dependencies |
 | [**nix-packages**](https://github.com/linychuo/nix-packages) | ❄️ Nix | My Nix package set |
 | [**my-blog**](https://github.com/linychuo/my-blog) | 🦀 Rust | Personal blog built with Rust |
+
+---
+
+## 🌱 Now
+
+打磨 [**paperline**](https://github.com/linychuo/paperline) 的 AirPrint 兼容性（Rust · IPP + Canon BJNP），
+顺手把家里的机器做成「打印 + 存储」的自托管节点。
 
 ---
 
