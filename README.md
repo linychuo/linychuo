@@ -51,7 +51,6 @@
 
 <div align="center">
   <img src="https://streak-stats.demolab.com/?user=linychuo&hide_border=true&theme=tokyonight" alt="Contribution Streak" height="175" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=linychuo&layout=compact&hide_border=true&theme=tokyonight" alt="Top Languages" height="175" />
 </div>
 
 ---
